@@ -1,0 +1,70 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="820" height="820" viewBox="0 0 820 820" font-family="Noto Sans CJK SC, sans-serif">
+<rect width="100%" height="100%" fill="white"/>
+<text x="410.0" y="34" text-anchor="middle" font-size="22" font-weight="bold">夜场台面（8×8，边长1，带宽1）</text>
+<line x1="90.00" y1="90" x2="90.00" y2="730" stroke="#d9d9d9" stroke-width="1"/>
+<line x1="90" y1="90.00" x2="730" y2="90.00" stroke="#d9d9d9" stroke-width="1"/>
+<line x1="170.00" y1="90" x2="170.00" y2="730" stroke="#d9d9d9" stroke-width="1"/>
+<line x1="90" y1="170.00" x2="730" y2="170.00" stroke="#d9d9d9" stroke-width="1"/>
+<line x1="250.00" y1="90" x2="250.00" y2="730" stroke="#d9d9d9" stroke-width="1"/>
+<line x1="90" y1="250.00" x2="730" y2="250.00" stroke="#d9d9d9" stroke-width="1"/>
+<line x1="330.00" y1="90" x2="330.00" y2="730" stroke="#d9d9d9" stroke-width="1"/>
+<line x1="90" y1="330.00" x2="730" y2="330.00" stroke="#d9d9d9" stroke-width="1"/>
+<line x1="410.00" y1="90" x2="410.00" y2="730" stroke="#d9d9d9" stroke-width="1"/>
+<line x1="90" y1="410.00" x2="730" y2="410.00" stroke="#d9d9d9" stroke-width="1"/>
+<line x1="490.00" y1="90" x2="490.00" y2="730" stroke="#d9d9d9" stroke-width="1"/>
+<line x1="90" y1="490.00" x2="730" y2="490.00" stroke="#d9d9d9" stroke-width="1"/>
+<line x1="570.00" y1="90" x2="570.00" y2="730" stroke="#d9d9d9" stroke-width="1"/>
+<line x1="90" y1="570.00" x2="730" y2="570.00" stroke="#d9d9d9" stroke-width="1"/>
+<line x1="650.00" y1="90" x2="650.00" y2="730" stroke="#d9d9d9" stroke-width="1"/>
+<line x1="90" y1="650.00" x2="730" y2="650.00" stroke="#d9d9d9" stroke-width="1"/>
+<line x1="730.00" y1="90" x2="730.00" y2="730" stroke="#d9d9d9" stroke-width="1"/>
+<line x1="90" y1="730.00" x2="730" y2="730.00" stroke="#d9d9d9" stroke-width="1"/>
+<rect x="90" y="90" width="640" height="640" fill="none" stroke="#222" stroke-width="2.5"/>
+<text x="90.00" y="752" text-anchor="middle" font-size="12" fill="#555">0</text>
+<text x="78" y="734.00" text-anchor="end" font-size="12" fill="#555">0</text>
+<text x="170.00" y="752" text-anchor="middle" font-size="12" fill="#555">1</text>
+<text x="78" y="654.00" text-anchor="end" font-size="12" fill="#555">1</text>
+<text x="250.00" y="752" text-anchor="middle" font-size="12" fill="#555">2</text>
+<text x="78" y="574.00" text-anchor="end" font-size="12" fill="#555">2</text>
+<text x="330.00" y="752" text-anchor="middle" font-size="12" fill="#555">3</text>
+<text x="78" y="494.00" text-anchor="end" font-size="12" fill="#555">3</text>
+<text x="410.00" y="752" text-anchor="middle" font-size="12" fill="#555">4</text>
+<text x="78" y="414.00" text-anchor="end" font-size="12" fill="#555">4</text>
+<text x="490.00" y="752" text-anchor="middle" font-size="12" fill="#555">5</text>
+<text x="78" y="334.00" text-anchor="end" font-size="12" fill="#555">5</text>
+<text x="570.00" y="752" text-anchor="middle" font-size="12" fill="#555">6</text>
+<text x="78" y="254.00" text-anchor="end" font-size="12" fill="#555">6</text>
+<text x="650.00" y="752" text-anchor="middle" font-size="12" fill="#555">7</text>
+<text x="78" y="174.00" text-anchor="end" font-size="12" fill="#555">7</text>
+<text x="730.00" y="752" text-anchor="middle" font-size="12" fill="#555">8</text>
+<text x="78" y="94.00" text-anchor="end" font-size="12" fill="#555">8</text>
+<text x="732" y="770" font-size="14" fill="#333">x 向右 →</text>
+<text x="32" y="76" font-size="14" fill="#333">↑ y 向远</text>
+<text x="90" y="772" font-size="13" fill="#333">左近角 (0,0)</text>
+<g stroke="#1f4e9c" stroke-width="2.4" fill="none">
+  <line x1="237.00" y1="570.00" x2="263.00" y2="570.00"/>
+  <line x1="250.00" y1="557.00" x2="250.00" y2="583.00"/>
+</g>
+<text x="267.00" y="559.00" font-size="15" fill="#1f4e9c" font-weight="bold">灯甲·重3</text>
+<g stroke="#1f4e9c" stroke-width="2.4" fill="none">
+  <line x1="557.00" y1="490.00" x2="583.00" y2="490.00"/>
+  <line x1="570.00" y1="477.00" x2="570.00" y2="503.00"/>
+</g>
+<text x="587.00" y="479.00" font-size="15" fill="#1f4e9c" font-weight="bold">灯乙·重1</text>
+<g stroke="#1f4e9c" stroke-width="2.4" fill="none">
+  <line x1="397.00" y1="250.00" x2="423.00" y2="250.00"/>
+  <line x1="410.00" y1="237.00" x2="410.00" y2="263.00"/>
+</g>
+<text x="427.00" y="239.00" font-size="15" fill="#1f4e9c" font-weight="bold">灯丙·重2</text>
+<circle cx="181.67" cy="638.33" r="8" fill="#d11f1f"/>
+<text x="193.67" y="662.33" font-size="15" fill="#d11f1f" font-weight="bold">0.2208</text>
+<text x="193.67" y="680.33" font-size="12" fill="#d11f1f">最亮格 (1.1459, 1.1459)</text>
+<g font-size="13" fill="#333">
+<rect x="540" y="94" width="170" height="62" fill="white" stroke="#bbb" rx="6"/>
+<line x1="552" y1="108" x2="574" y2="108" stroke="#1f4e9c" stroke-width="2.4"/>
+<line x1="563" y1="97" x2="563" y2="119" stroke="#1f4e9c" stroke-width="2.4"/>
+<text x="582" y="112">空心十字＝灯（旁标重量）</text>
+<circle cx="563" cy="136" r="7" fill="#d11f1f"/>
+<text x="582" y="141" fill="#d11f1f">实心点＝最亮格 0.2208</text>
+</g>
+</svg>
